@@ -173,8 +173,8 @@ class Sut:
 
 
 
-# To ge the SUTs, you need in EMB to run the script "scripts/dist.py True" to
-# generate a dist.zip file that you can upload on cluster.
+# To get the SUTs, you need in WFD to run "scripts/dist.py" and then "scripts/dist.py --evomaster".
+# This script reads the jars from $WFD_DIR/dist and copies the needed ones into the experiment folder.
 # Note: the values after the SUT names is multiplicative factor for how long
 # experiments should be run.
 # Depending on what experiments you are running, might want to de-select some
@@ -198,6 +198,7 @@ SUTS = [
     Sut("traccar", JDK_21),
     Sut("genome-nexus",  JDK_8),
     Sut("gestaohospital",  JDK_8),
+    Sut("gravitee", JDK_21),
     Sut("http-patch-spring", JDK_11),
     Sut("jasper",  JDK_25),
     Sut("joinus", JDK_21),
