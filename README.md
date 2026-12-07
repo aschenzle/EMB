@@ -351,9 +351,10 @@ Run `python scripts/dist-wb-selected.py --list` to see supported names, which ar
 The selective script builds the requested apps and their required project dependencies, copies their SUT and runner JARs plus the EvoMaster agent and JaCoCo JARs to `dist`, and does not clear `dist` (matching files are updated).
 Use `--dry-run` to inspect the planned commands without building.
 
-To compare DynamoDB search settings, run `python scripts/run-wb-comparison.py --app gdpr-kv --runs 5 --seed 26 --evomaster-jar <path-to-evomaster.jar>` (use JDK 21 via `--java` if it is not on `PATH`). Each cycle runs without DynamoDB heuristics, with heuristics but no insertions, and with both heuristics and insertions. Raw output is saved under `results/<app>/cycle-###/<mode>/`.
+To compare DynamoDB search settings, run `python scripts/run-wb-comparison.py --app gdpr-kv --runs 5 --evomaster-jar <path-to-evomaster.jar>` (use JDK 21 via `--java` if it is not on `PATH`). Each cycle runs without DynamoDB heuristics, with heuristics but no insertions, and with both heuristics and insertions; raw output is saved under `results/<app>/cycle-###/<mode>/`.
 Omit `--seed` to generate a different random seed for each cycle; the three modes within a cycle use that same seed, recorded in each mode's `run.json`.
 On Windows, `run-gdpr.bat` and `paper-tracker.bat` provide the corresponding app names and pass through additional command-line options, for example `run-gdpr.bat --evomaster-jar <path-to-evomaster.jar> --java <path-to-java.exe>`.
+Use `build-ddb.bat` to compile the DynamoDB SUTs and EvoMaster controllers and copy their JARs to `dist` without running the experiments. Set `EMB_JAVA_HOME` if JDK 21 is installed elsewhere.
 Run `python scripts/summarize-wb-comparison.py` to collect one row per cycle and mode in `results/comparison-summary.csv`.
 
 

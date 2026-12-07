@@ -23,6 +23,9 @@
         <module>flight-search-api</module>
         <module>pn-paper-tracker</module>
         <module>gravitee</module>
+        <module>pn-mandate</module>
+        <module>reciter</module>
+        <module>arcane-dam-server</module>
     </modules>
 
 </project>

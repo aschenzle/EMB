@@ -36,6 +36,10 @@ js_npm/evomaster-client-js
 /dist.zip
 /dist/
 /results/
+/baseline_results/
+/baseline_results_2/
+/results_old/
+/em.yaml
 __pycache__/
 *.pyc
 
@@ -365,6 +369,16 @@ scripts/dockerize/dockerfiles
 /jdk_21_maven/em/embedded/rest/pn-paper-tracker/target/
 /jdk_21_maven/em/external/rest/gravitee/target/
 /jdk_21_maven/em/embedded/rest/gravitee/target/
+/jdk_21_maven/cs/rest/arcane-dam-server/target/
+/jdk_21_maven/em/external/rest/arcane-dam-server/target/
+/jdk_21_maven/em/embedded/rest/arcane-dam-server/target/
+/jdk_21_maven/cs/rest/pn-mandate/target/
+/jdk_21_maven/em/external/rest/pn-mandate/target/
+/jdk_21_maven/em/embedded/rest/pn-mandate/target/
+/jdk_21_maven/em/external/rest/pn-dynamodb-common/target/
+/jdk_21_maven/cs/rest/reciter/target/
+/jdk_21_maven/em/external/rest/reciter/target/
+/jdk_21_maven/em/embedded/rest/reciter/target/
 /jdk_11_maven/em/embedded/rest/tracking-system/target/
 /jdk_11_maven/em/external/rest/tracking-system/target/
 /jdk_17_maven/em/embedded/rest/tiltaksgjennomforing/target/
